@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Nadhif</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- LOGIN PAGE -->
+    <div class="login-container" id="loginPage">
+        <div class="login-box">
+            <h2>Login Portofolio</h2>
+            <input type="text" id="username" placeholder="Masukkan Username">
+            <input type="password" id="password" placeholder="Masukkan Password">
+            <button onclick="login()">Login</button>
+            <p id="error"></p>
+        </div>
+    </div>
+
+    <!-- MAIN WEBSITE -->
+    <div id="mainPage" style="display:none;">
+
+        <!-- Landing -->
+        <section class="landing">
+            <h1 class="fade-in">Selamat Datang 👋</h1>
+            <p class="fade-in">Website Portofolio Pribadi Saya</p>
+        </section>
+
+        <!-- Profile -->
+        <section class="profile">
+            <img src="fotokalian.jpg" alt="Foto Saya">
+            <h2>Nama Lengkap: Nadhif Maheswara</h2>
+            <p>Kelas & Jurusan: XII TJKT 3</p>
+            <p>
+                Saya adalah siswa yang sedang belajar web development.
+                Saya tertarik pada dunia coding, desain, dan teknologi.
+            </p>
+            <button onclick="hubungiSaya()">Hubungi Saya</button>
+        </section>
+
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
